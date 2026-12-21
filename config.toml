@@ -11,3 +11,10 @@ arch = "arm64-v8a"
 version = "2026.12.04-release"
 excluded-patches = "'Ignore device limit'"
 enable-update-checks = false
+
+[TikTok-HushFeed]
+app-name = "TikTok"
+build-mode = "both"
+patches-source = "SysAdminDoc/hushfeed"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly"
+enable-update-checks = false
