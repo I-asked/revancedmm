@@ -1,6 +1,6 @@
 {
   "version": "v2026.12.04-release (patches 3.5.3.mpp)",
-  "versionCode": 2,
-  "zipUrl": "https://github.com/I-asked/revancedmm/releases/download/2/soundcloud-morphe-module-v2026.12.04-release-arm64-v8a.zip",
+  "versionCode": 3,
+  "zipUrl": "https://github.com/I-asked/revancedmm/releases/download/3/soundcloud-morphe-module-v2026.12.04-release-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/I-asked/revancedmm/update/build.md"
 }
