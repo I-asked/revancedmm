@@ -570,16 +570,16 @@ dl_direct() {
 		epr "Given direct-dlurl for $output is not compatible. Set proper 'arch' and 'version' options."
 		return 1
 	fi
-	if [ "${url##*.}" = "apkm" ]; then
+	if [ "${url##*.}" != "apkm" ]; then
+		req "$url" "${output}" || return 1
+	else
 		req "$url" "${output}.apkm" || return 1
 		merge_splits "${output}.apkm" "$output"
-	else
-		req "$url" "${output}" || return 1
 	fi
 }
 get_direct_vers() { cut -d- -f2 <<<"$__DIRECT_APKNAME__"; }
 get_direct_pkg_name() { cut -d- -f1 <<<"$__DIRECT_APKNAME__"; }
-get_direct_resp() { __DIRECT_APKNAME__=$(awk -F/ '{print $NF}' <<<"$1"); }
+get_direct_resp() { __DIRECT_APKNAME__=$(awk -F/ '{print $NF}' <<<"$1" |awk -F# '{print$NF}'); }
 # --------------------------------------------------
 
 patch_apk() {
