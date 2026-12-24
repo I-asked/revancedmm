@@ -11,4 +11,4 @@ Patches: SysAdminDoc/hushfeed/patches-0.90.0.mpp
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
-Patches: kondratjev/morphe-patches/patches-1.30.2.mpp        
+Patches: kondratjev/morphe-patches/patches-1.30.2.mpp          
